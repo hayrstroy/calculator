@@ -162,19 +162,22 @@
     }
 
     .tariff-button {
-      padding: 14px 12px;
+      padding: 14px 8px;
       background: transparent;
       border: none;
       border-radius: 10px;
       cursor: pointer;
       text-align: center;
       font-weight: 700;
-      font-size: 13px;
+      font-size: clamp(11px, 3vw, 13px);
       color: var(--slate-500);
       transition: all 0.4s cubic-bezier(0.22, 1, 0.36, 1);
       position: relative;
       font-family: 'Manrope', sans-serif;
       letter-spacing: -0.2px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
 
     .tariff-button:hover {
