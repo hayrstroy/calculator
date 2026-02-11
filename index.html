@@ -2,7 +2,10 @@
 <html lang="ru">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"/>
+  <meta name="theme-color" content="#BD413C">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-capable" content="yes">
   <title>Хайр Строй — Калькулятор рассрочки</title>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
@@ -30,13 +33,21 @@
     body {
       font-family: 'Manrope', sans-serif;
       background: var(--slate-900);
+      background: linear-gradient(135deg, #BD413C 0%, #8B2E28 30%, #5C3A34 60%, #3D3733 100%);
       min-height: 100vh;
+      min-height: -webkit-fill-available;
       display: flex;
       align-items: center;
       justify-content: center;
       padding: 20px;
+      padding: max(20px, env(safe-area-inset-top)) max(20px, env(safe-area-inset-right)) max(20px, env(safe-area-inset-bottom)) max(20px, env(safe-area-inset-left));
       position: relative;
       overflow-x: hidden;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    html {
+      background: linear-gradient(135deg, #BD413C 0%, #8B2E28 30%, #5C3A34 60%, #3D3733 100%);
     }
 
     /* Brand gradient background */
